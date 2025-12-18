@@ -16,10 +16,11 @@ import { FormGroupP } from './form-group-p/form-group-p';
 import { TempFormModulePrac } from './temp-form-module-prac/temp-form-module-prac';
 import { Datapassbetparentchild } from './datapassbetparentchild/datapassbetparentchild';
 import { ArraydatapassbetparCh } from './arraydatapassbetpar-ch/arraydatapassbetpar-ch';
+import { Header2 } from './header2/header2';
 
 @Component({
   selector: 'app-root',
-  imports: [ArraydatapassbetparCh],
+  imports: [Header2],
   templateUrl: './app.html',
   styleUrl: './app.css',
 })

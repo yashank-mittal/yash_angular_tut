@@ -1,0 +1,16 @@
+<header class="header">
+  <button class="hamburger" (click)="toggleMenu()">
+    ☰
+  </button>
+
+  @if(menuOpen) {
+    <div class="menu">
+        <a routerLink="/" routerLinkActive="active" [routerLinkActiveOptions]="{ exact: true }" (click)="closeMenu()">Home</a>
+        <a routerLink="/about" routerLinkActive="active" (click)="closeMenu()">About</a>
+        <a routerLink="/contact" routerLinkActive="active" (click)="closeMenu()">Contact</a>
+    </div>
+  }
+
+
+  <span class="title">My App</span>
+</header>
