@@ -1,0 +1,26 @@
+<p>if-else-con works!</p>
+
+<input  type="text"  placeholder="Enter your color" name="" #changeColor/>
+<br />
+<br />
+<button (click)="handleChange(changeColor.value)">Change</button>
+
+@if(color == 1){
+    <div style="background-color: red;width: 100px;height: 100px;"></div>
+    <br />
+    <br />
+}
+@else if (color == 2) {<div style="background-color: green;width: 100px;height: 100px;"></div>
+<br />
+<br />}
+@else if (color == 3) {
+    <div style="background-color: blue;width: 100px;height: 100px;"></div>
+    <br />
+    <br />
+}
+@else if (color == 4) {
+    <div style="background-color: yellow;width: 100px;height: 100px;"></div>
+    <br />
+    <br />
+}
+

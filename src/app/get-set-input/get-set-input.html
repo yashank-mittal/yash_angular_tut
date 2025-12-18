@@ -1,0 +1,18 @@
+<h1>Get Set Input</h1>
+
+<h2>Value is : {{displayName}}</h2>
+<input type="text" (change)="getName($event)" placeholder="Enter Name" value={{name}} />
+<br />
+<br />
+<button (click)="dName()">Get Value</button>
+<br />  
+<button (click)="setName()">Set value</button>  
+
+<hr>
+
+<input type="text" placeholder="Enter Email" value={{name}} #emailtype/>
+<br />
+<br />
+<button (click)="getEmail(emailtype.value)">GetName</button>
+<br />
+<button (click)="setEmail()">SetEmail</button>

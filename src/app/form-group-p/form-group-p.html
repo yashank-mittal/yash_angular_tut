@@ -1,0 +1,25 @@
+<p>form-group-p works!</p>
+
+<form action="" method="post" [formGroup]="profileForm" (ngSubmit)="onSubmit()">
+    <input type="text" placeholder="Enter Name" formControlName="name" />
+    @if(name?.hasError('required')){<span>*</span>}
+    <br />
+    @if(name?.invalid && (name?.dirty || name?.touched)){<span class="error">Please provide Name</span>}
+    <br />
+    <br />
+    <input type="text" placeholder="Enter Password" formControlName="password"/>
+    @if(password?.hasError('required')){<span>*</span>}
+    @else if(password?.hasError('maxlength')){<span>Password cannot exceed 6 characters</span>}
+    <br />
+    @if(password?.invalid && (password?.dirty || password?.touched)){<span class="error">Please provide valid Password</span>}
+    <br />
+    <br />
+    <input type="text" placeholder="Enter Email" formControlName="email"/>
+    @if(email?.hasError('required')){<span>*</span>}
+    @else if(email?.hasError('pattern')){<span>Invalid email format</span>}
+    <br />
+    @if(email?.invalid && (email?.dirty || email?.touched)){<span class="error">Please provide Email</span>}
+    <br />
+    <br />
+    <button >Submit</button>
+</form>

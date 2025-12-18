@@ -1,0 +1,6 @@
+<p>two-way-binding-p works!</p>
+
+<!-- <input [(ngModel)]="name" type="text" placeholder="Enter Your Name"/> -->
+ <input #nameInput type="text" placeholder="Enter Your Name" (change)="name = nameInput.value"/>
+
+<h2>{{name}}</h2>

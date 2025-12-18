@@ -1,0 +1,23 @@
+<p>loop-it works!</p>
+
+@for(student of students;track student)
+{
+    <span style="margin: 10px;">{{student.name}}</span>
+    <span style="margin: 10px;">{{student.age}}</span>
+    <span>{{student.email}}</span>
+    <br />
+    <br />
+}
+
+<hr>
+
+@for(student of students;track student;let id=$index)
+{
+    <span style="margin: 10px;">{{id+1}}</span>
+    <span style="margin: 10px;">{{student.name}}</span>
+    <span style="margin: 10px;">{{student.age}}</span>
+    <span style="margin: 10px;">{{student.email}}</span>
+    <button style="margin: 10px;" (click)="getName(student.name)">Get Name</button>
+    <br />
+    <br />
+}

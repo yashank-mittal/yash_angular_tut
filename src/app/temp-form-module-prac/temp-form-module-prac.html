@@ -1,0 +1,27 @@
+
+<h1>Templare Driven Fomrs</h1>
+
+<form #userform="ngForm" (ngSubmit)="userDetails(userform.value)">
+    <input #name="ngModel" type="text" required placeholder="Enter Name" name="name" ngModel/>
+    @if(name.invalid && name.touched){<span class="error">Name is Required</span>}
+    <br />
+    <br />
+    <input type="text" #password="ngModel" required minlength="5" maxlength="10" placeholder="Enter Password" name="password" ngModel/>
+    @if (password.invalid && password.touched) {<span class="error">Invalid Password</span>}
+    <br />
+    <br />
+    <select name="gender" ngModel>
+        <option value="">Select Gender</option>
+        <option value="male">Male</option>
+        <option value="female">Female</option>
+    </select>
+    <br />
+    <br />
+    <button [disabled]="userform.invalid">Add User</button>
+</form>
+
+<h2>{{users?.name}}</h2>
+<h2>{{users?.password}}</h2>
+<h2>{{users?.gender}}</h2>
+
+

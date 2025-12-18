@@ -1,0 +1,19 @@
+import { Component } from '@angular/core';
+import { ActivatedRoute } from '@angular/router';
+
+@Component({
+  selector: 'app-user',
+  imports: [],
+  templateUrl: './user.html',
+  styleUrl: './user.css',
+})
+export class User {
+  name: string | null = '';
+  constructor(private route: ActivatedRoute) {}
+  ngOnInit(): void {
+    this.route.params.subscribe((data) => {
+      console.log(data['id']);
+      this.name = data['name'];
+    });
+  }
+}

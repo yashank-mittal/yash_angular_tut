@@ -1,0 +1,37 @@
+<!-- <h1>MAIN Component</h1> -->
+
+<!-- <app-buttonClick></app-buttonClick> -->
+ <!-- <app-data-type-var></app-data-type-var> -->
+  <!-- <app-get-set-input></app-get-set-input> -->
+   <!-- <app-if-else-con></app-if-else-con> -->
+    <!-- <app-loop-it></app-loop-it> -->
+     <!-- <app-signals-p></app-signals-p> -->
+      <!-- <app-computed-signals-p></app-computed-signals-p> -->
+       <!-- <app-effects-ap></app-effects-ap> -->
+        <!-- <app-two-way-binding-p></app-two-way-binding-p> -->
+
+        <!-- <app-header></app-header>
+        <router-outlet /> -->
+
+        <!-- <app-form-group-p></app-form-group-p> -->
+         <!-- <app-temp-form-module-prac></app-temp-form-module-prac> -->
+
+         <!-- Pass Data from parent to child -->
+          <!-- <h1>Pass data Form parent to Child</h1>
+          <app-datapassbetparentchild [user]="selectedUser" [selectedUser] = "selectedUser"></app-datapassbetparentchild>
+          <br />
+          <br />
+          <select #selectedVale (change)="selectedValue(selectedVale.value)">
+            <option value="">Select Gender</option>
+            <option value="Male">Male</option>
+            <option value="Female">Female</option>
+          </select> -->
+
+          <!-- Pass Array Data -->
+           <h1>Pass Array Data from parent to child</h1>
+           @for(user of users;track user)
+           {
+            <app-arraydatapassbetpar-ch [user] = "user"></app-arraydatapassbetpar-ch>
+           }
+
+          
